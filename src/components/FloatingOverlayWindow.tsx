@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { ExternalLink, GripHorizontal, Minimize2, X } from 'lucide-react';
 import { HudControlState } from '../types/geminiVip';
 import { soundEngine } from '../utils/sound';
+import geminiVipLogoImg from '../assets/gemini-vip-logo.png';
 
 interface FloatingOverlayWindowProps {
   isOpen: boolean;
@@ -312,10 +313,10 @@ export function FloatingOverlayWindow({
           className="flex h-14 w-14 items-center justify-center overflow-hidden rounded-full border-2 border-cyan-400 bg-[#12101E] shadow-[0_10px_30px_rgba(34,211,238,0.4)] transition-transform active:scale-95"
         >
           <img
-            src="/assets/aistudio/Screenshot_20261209-155744_db709cef.png"
+            src={geminiVipLogoImg}
             alt="GEMINi -VIP"
             referrerPolicy="no-referrer"
-            className="h-full w-full scale-[1.08] object-cover object-center pointer-events-none"
+            className="pointer-events-none h-full w-full scale-[1.06] object-cover object-center"
           />
         </button>
       </div>

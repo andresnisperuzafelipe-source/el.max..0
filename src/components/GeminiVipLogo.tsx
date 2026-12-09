@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import geminiVipLogoImg from '../assets/gemini-vip-logo.png';
 
 interface GeminiVipLogoProps {
   variant: 'crest' | 'monogram';
@@ -15,11 +16,11 @@ export function GeminiVipLogo({ variant, className = '' }: GeminiVipLogoProps) {
       >
         {!imgError ? (
           <img
-            src="/assets/aistudio/Screenshot_20261209-155744_db709cef.png"
+            src={geminiVipLogoImg}
             alt="Logo GEMINi -VIP"
             referrerPolicy="no-referrer"
             onError={() => setImgError(true)}
-            className="h-full w-full scale-[1.08] object-cover object-center"
+            className="h-full w-full scale-[1.06] object-cover object-center"
           />
         ) : (
           <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-[#1B1322] to-[#0B0A10] text-xs font-bold tracking-wider text-rose-400">
