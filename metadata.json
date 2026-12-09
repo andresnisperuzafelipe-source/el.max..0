@@ -1,0 +1,6 @@
+{
+  "name": "GEMINi -VIP",
+  "description": "Panel de control visual e interfaz táctica GEMINi -VIP con acceso por clave y previsualización interactiva.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

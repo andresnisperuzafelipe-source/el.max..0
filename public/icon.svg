@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="28" fill="#0B0C14"/>
+  <circle cx="64" cy="64" r="46" stroke="#E11D48" stroke-width="4" fill="#14111F"/>
+  <text x="64" y="72" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-weight="800" font-size="28">VIP</text>
+</svg>
