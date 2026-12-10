@@ -1,0 +1,8 @@
+{
+  "appId": "com.geminivip.app",
+  "appName": "GEMINi -VIP",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#0B0C14"
+  }
+}
